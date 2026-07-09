@@ -1,1 +1,1 @@
-# AgriEval
+# CEval-AgriQA
