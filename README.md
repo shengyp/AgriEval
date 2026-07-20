@@ -1,1 +1,1 @@
-# CEval-AgriQA
+# MCEval-AgriQA
